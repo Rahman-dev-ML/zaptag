@@ -1,0 +1,10 @@
+# Zaptag: AR Laser Tag Party
+
+> Zaptag is an iPhone game (iOS 16 or later) that turns phones into laser tag. Two to four friends join one Wi-Fi network or one phone's hotspot; the camera finds each player and a health bar floats over them. Players are "tagged out", with sparks only. There are also solo modes with drones in your room. No account. Camera pictures stay on the phone.
+
+- [How to play laser tag with phones](https://rahman-dev-ml.github.io/zaptag/how-to-play-laser-tag-with-phones/)
+- [Games to play on a hotspot without internet](https://rahman-dev-ml.github.io/zaptag/games-to-play-on-a-hotspot-without-internet/)
+- [Is Zaptag safe?](https://rahman-dev-ml.github.io/zaptag/is-zaptag-safe/)
+- [FAQ](https://rahman-dev-ml.github.io/zaptag/faq/)
+- [Privacy](https://rahman-dev-ml.github.io/zaptag/privacy/)
+- [Press kit](https://rahman-dev-ml.github.io/zaptag/press/)
