@@ -1,53 +1,16 @@
 <!doctype html>
-<html lang="en" dir="ltr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Join a Zaptag game</title>
-<meta name="description" content="You scanned a Zaptag invite. Get the game, open it and scan again to join.">
-<link rel="canonical" href="https://rahman-dev-ml.github.io/zaptag/join/">
-<link rel="alternate" hreflang="en" href="https://rahman-dev-ml.github.io/zaptag/join/"><link rel="alternate" hreflang="x-default" href="https://rahman-dev-ml.github.io/zaptag/join/">
-<meta name="apple-itunes-app" content="app-id=6852424915, app-argument=https://rahman-dev-ml.github.io/zaptag/join/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Join a Zaptag game">
-<meta property="og:description" content="You scanned a Zaptag invite. Get the game, open it and scan again to join.">
-<meta property="og:url" content="https://rahman-dev-ml.github.io/zaptag/join/">
-<meta property="og:image" content="https://rahman-dev-ml.github.io/zaptag/assets/og-1200x630.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#ff6a3d">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="robots" content="noindex">
-<link rel="icon" href="/zaptag/assets/icon-180.png">
-<link rel="apple-touch-icon" href="/zaptag/assets/icon-180.png">
-<link rel="stylesheet" href="/zaptag/assets/site.css">
-
-</head>
-<body>
-<header class="top">
-<a class="brand" href="/zaptag/"><img src="/zaptag/assets/icon-180.png" alt="" width="36" height="36"> Zaptag</a>
-<nav aria-label="Main">
-<a href="/zaptag/how-to-play-laser-tag-with-phones/">How to play</a>
-<a href="/zaptag/is-zaptag-safe/">Safety</a>
-<a href="/zaptag/faq/">FAQ</a>
-</nav>
-<details class="langs"><summary>English</summary><div><a href="/zaptag/join/" aria-current="true" hreflang="en">English</a><a href="/zaptag/es/" hreflang="es">Español</a><a href="/zaptag/pt-br/" hreflang="pt-BR">Português (Brasil)</a><a href="/zaptag/ar/" hreflang="ar">العربية</a><a href="/zaptag/hi/" hreflang="hi">हिन्दी</a><a href="/zaptag/id/" hreflang="id">Bahasa Indonesia</a><a href="/zaptag/zh-tw/" hreflang="zh-Hant">繁體中文</a></div></details>
-</header>
-<main>
-<section class="hero">
-<h1>You are invited to a Zaptag game</h1>
-<p class="lead">Your friend is hosting a game of phone laser tag.</p>
-<ol><li>Download Zaptag from the App Store (free).</li><li>Join the same Wi-Fi or hotspot as your friend.</li><li>Open Zaptag, tap Join and scan the code on your friend&#x27;s phone again.</li></ol>
-<p>Already have Zaptag? Open it and tap Join.</p>
-<div class="buttons">
-<a class="btn store" href="https://apps.apple.com/app/apple-store/id6852424915?ct=invite-qr&mt=8" rel="noopener">Download on the App Store</a>
-<span class="btn soon" aria-disabled="true">Android: coming later</span>
-</div>
-<p class="small">Free on iPhone (iOS 16 or later).</p>
-</section></main>
-<footer>
-<p><a href="/zaptag/faq/">FAQ</a> · <a href="/zaptag/is-zaptag-safe/">Safety</a> · <a href="/zaptag/privacy/">Privacy</a> · <a href="/zaptag/press/">Press kit</a></p>
-<p class="small">Zaptag is made by an independent developer. No account, no ads, no tracking.</p>
-<p class="small">Apple, iPhone and App Store are trademarks of Apple Inc.</p>
-</footer>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Join my Zaptag battle</title>
+<meta name="apple-itunes-app" content="app-id=6852424915">
+<meta property="og:title" content="Join my Zaptag battle">
+<meta property="og:description" content="Laser tag with your phones. Same Wi-Fi, no gear.">
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0E0D16;color:#fff;font:16px/1.4 system-ui,sans-serif;text-align:center}a{display:inline-block;margin-top:16px;padding:14px 22px;border-radius:14px;background:#FFB13D;color:#111;font-weight:700;text-decoration:none}</style>
+</head><body><main style="padding:16px"><h1>Join my Zaptag battle</h1><p id="code"></p><a id="go" href="https://apps.apple.com/app/id6852424915">Get Zaptag on the App Store</a><p style="opacity:.7">Already have it? Open Zaptag, tap Real battle → Join, and type the code.</p></main>
+<script>
+// The one place that decides where invites land. Add ppid=<custom product page id> here when the invite page exists; no app update needed.
+var STORE='https://apps.apple.com/app/id6852424915', PPID='';
+var q=new URLSearchParams(location.search), c=q.get('c');
+if(/^\d{6}$/.test(c||''))document.getElementById('code').textContent='Room code: '+c;
+var url=STORE+(PPID?'?ppid='+PPID:'');document.getElementById('go').href=url;
+if(/iPhone|iPad|iPod/.test(navigator.userAgent))setTimeout(function(){location.replace(url)},1200);
+</script></body></html>
